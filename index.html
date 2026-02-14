@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop preload="auto" autoplay muted>
+        <!-- Add your romantic song here -->
+        <source src="romantic-song.mp3" type="audio/mpeg">
+        <source src="romantic-song.ogg" type="audio/ogg">
+    </audio>
+    
+    <!-- Mute Button -->
+    <button id="muteToggle" class="mute-toggle" aria-label="Mute music">
+        <span class="mute-icon">🔊</span>
+    </button>
+    
+    <div class="hearts-background"></div>
+    
+    <div class="container">
+        <div class="bubu-dudu-float">
+            <div class="character bubu">🐻</div>
+            <div class="character dudu">🐼</div>
+            <div class="heart-between">💕</div>
+        </div>
+        
+        <div class="main-heart" id="mainHeart">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50,90 C20,70 10,50 10,35 C10,20 20,10 32,10 C40,10 46,14 50,20 C54,14 60,10 68,10 C80,10 90,20 90,35 C90,50 80,70 50,90 Z" fill="currentColor"/>
+            </svg>
+            <span class="tap-text">Tap</span>
+        </div>
+        
+        <div class="romantic-quote">
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+            </svg>
+            <p class="quote-text" id="romanticQuote">In all the world, there is no one for me like you...</p>
+        </div>
+        
+        <h1 class="title">Happy Valentine's Day</h1>
+        
+        <div class="date-display">
+            <span class="date-label">February 14, 2026</span>
+            <span class="heart-separator">•</span>
+            <span class="days-together" id="daysTogether">Forever & Always ❤️</span>
+            <span class="heart-separator">•</span>
+            <span class="days-together" id="daysTogether">Puchu & Girri</span>
+        </div>
+        
+        <div class="message-box">
+            <p class="message typewriter" id="typewriter"></p>
+        </div>
+        
+        <div class="love-letter">
+            <div class="letter-header">💌 A Letter For You 💌</div>
+            <div class="letter-content">
+                <p>My Puchu,</p>
+                <p>I am really sorry for hurting my baby, but let me try to tell you what you actually mean to me...</p>
+                <p>Every moment with you feels like yes this is all i want. You take me to a world which I never knew it existed. At the end i just want to be with you, let everything else fade away, and just our beautiful connection remains.</p>
+                <p>You've shown me what true love feels like - patient, kind, and unconditional.</p>
+                <p>Thank you for dropping into my life and making it ours</p>
+                <p class="letter-signature">All my love, always and forever ❤️</p>
+            </div>
+        </div>
+        
+        <div class="interactive-hearts-grid">
+            <div class="grid-label">Click the hearts to discover what makes you so special 💕</div>
+            <div class="hearts-grid" id="heartsGrid"></div>
+        </div>
+        
+
+        
+        <div class="bubu-dudu-section">
+            <div class="bubu-dudu-title">🐻💕🐼 Like Bubu & Dudu 🐼💕🐻</div>
+            <div class="bubu-dudu-cards">
+                <div class="bubu-card">
+                    <div class="bear-emoji">🐻</div>
+                    <h3>Like Dudu</h3>
+                    <p>I'll always be there to comfort you</p>
+                </div>
+                <div class="dudu-card">
+                    <div class="bear-emoji">🐼</div>
+                    <h3>Like Bubu</h3>
+                    <p>You fill my world with joy</p>
+                </div>
+                <div class="together-card">
+                    <div class="bear-emoji">💑</div>
+                    <h3>Together</h3>
+                    <p>We're perfect for each other</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="love-meter">
+            <div class="meter-label">How Much I Love You</div>
+            <div class="meter-container">
+                <div class="meter-fill" id="loveMeter"></div>
+            </div>
+            <div class="meter-text" id="meterText">Loading...</div>
+        </div>
+        
+        <button class="love-button" id="loveButton">
+            <span class="button-text">Click for a surprise!</span>
+            <span class="button-icon">💝</span>
+        </button>
+        
+        <div class="surprise-message" id="surpriseMessage">
+            <h2>You will always be my sweet little cute pretty baby girl! 💕</h2>
+            <p>Cheers to Us ❤️</p>
+            <div class="surprise-hearts">
+                <span>💖</span><span>💕</span><span>💗</span><span>💝</span><span>💓</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
